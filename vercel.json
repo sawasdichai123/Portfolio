@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/robot-project.html", "destination": "/projects/robot", "permanent": true },
+    { "source": "/sundae-project.html", "destination": "/projects/sundae", "permanent": true },
+    { "source": "/pos-project.html", "destination": "/projects/pos", "permanent": true },
+    { "source": "/crypto-project.html", "destination": "/projects/crypto", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-paper: #F9F8F6;
+  --color-surface: #FFFFFF;
+  --color-stone-subtle: #F1EFEA;
+  --color-rule: #E4E0D8;
+  --color-rule-strong: #D0C9BD;
+  --color-ink: #141413;
+  --color-ink-secondary: #4A4945;
+  --color-ink-muted: #76736C;
+  --color-vermilion: #C83E2B;
+  --color-vermilion-dark: #A63121;
+  --color-pass: #157A4F;
+  --color-terminal-bg: #111315;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(200, 62, 43, 0.14);
+    color: var(--color-vermilion-dark);
+  }
+}
+
+/* Subtle Swiss editorial hairlines and image treatments */
+.editorial-rule {
+  border-color: var(--color-rule);
+}
+
+.swiss-grid-bg {
+  background-image: linear-gradient(to right, rgba(20, 20, 19, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-muted);
+}
