@@ -666,9 +666,15 @@ export function HomePage({ onOpenLightbox }: HomePageProps) {
                     <p className="text-sm text-ink-secondary leading-relaxed">{cert.description}</p>
                   </div>
                   <div className="pt-4 border-t border-rule flex flex-wrap items-center justify-between gap-3">
-                    <span className="font-mono text-xs text-ink-muted">
-                      Verify ID: <strong className="text-ink">{cert.verificationCode}</strong>
-                    </span>
+                    {cert.verificationCode ? (
+                      <span className="font-mono text-xs text-ink-muted">
+                        Verify ID: <strong className="text-ink">{cert.verificationCode}</strong>
+                      </span>
+                    ) : (
+                      <span className="font-mono text-xs text-ink-muted">
+                        Issuer: <strong className="text-ink">{cert.issuer}</strong>
+                      </span>
+                    )}
                     <button
                       type="button"
                       onClick={() => onOpenLightbox({ images: [cert.image] })}

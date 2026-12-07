@@ -389,6 +389,21 @@ export const activityGroupsData: ActivityGroup[] = [
 
 export const certificationsData: CertificationItem[] = [
   {
+    id: 'nt-industrial-innovation-project-2026',
+    category: 'Industry-Driven Project',
+    title: 'Industrial Innovation Project Participant',
+    date: '19 November 2026',
+    issuer: 'National Telecom (NT) & Bangkok University Graduate School',
+    description:
+      'Recognized for participating in a 10-month industry-driven project (15 January – 20 November 2026), gaining practical learning experiences through real industry challenges in collaboration with experts from National Telecom (NT) and Bangkok University.',
+    image: {
+      src: '/assets/certifications/NT-Industrial-Innovation-Project-2026.jpg',
+      alt: 'Certificate of Industrial Innovation Project Participant from National Telecom (NT) and Bangkok University Graduate School',
+      caption:
+        'Certificate of Industrial Innovation Project Participant — National Telecom (NT) & Bangkok University (Nov 2026)',
+    },
+  },
+  {
     id: 'ncsa-cybersecurity-foundation',
     category: 'IT Certifications',
     title: 'Cybersecurity Foundation Course',

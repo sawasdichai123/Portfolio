@@ -111,7 +111,7 @@ export interface CertificationItem {
   title: string;
   date: string;
   issuer: string;
-  verificationCode: string;
+  verificationCode?: string;
   description: string;
   image: LightboxImage;
 }
